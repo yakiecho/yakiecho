@@ -25,9 +25,14 @@
     <strong>Java</strong>: Modding Minecraft
   </li>
   <li>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Lua-Logo.svg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original" alt="Lua" style="width: 24px; height: 24px; vertical-align: middle;"/> 
+    <strong>Java</strong>: Scripts, programs for CC:T, OC-2 in Minecraft
+  </li>
+  <li>
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ArmA_3_Logo_%28Black_Transparent%29.png/320px-ArmA_3_Logo_%28Black_Transparent%29.png" alt="Arma 3 SQF" style="width: 30px; height: auto; vertical-align: middle;"/> 
     <strong>Arma 3 SQF</strong>
   </li>
+  
 </ul>
 
 <h3 style="font-family: 'Courier New', Courier, monospace; color: #34495e; text-align: center;">Also know (where a bit, where a lot):</h3>
@@ -36,18 +41,15 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" style="width: 30px; height: 30px;"/>
   <img src="https://www.elexence.fr/images/Distributeur10/Composants/SOFUbuntu_20-04LTS_64_1z.png" alt="Ubuntu" title="Ubuntu" style="width: 40px; height: auto;"/>
   <img src="https://avatars.githubusercontent.com/u/434715?s=280&v=4" alt="GPG" title="GPG" style="width: 30px; height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" style="width: 30px; height: 30px;"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" alt="PyCharm" title="PyCharm" style="width: 30px; height: 30px;"/>
   <img src="https://www.fileeagle.com/data/2022/05/dotPeek.png" alt="dotPeek" title="dotPeek" style="width: 30px; height: 30px;"/>
-  <img src="https://www.helenjoscott.com/wp-content/uploads/2020/09/1200px-IntelliJ_IDEA_Logo.png" alt="IntelliJ IDEA" title="IntelliJ IDEA" style="width: 30px; height: 30px;"/>
+  <img src="https://icon.icepanel.io/Technology/svg/IntelliJ-IDEA.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" style="width: 30px; height: 30px;"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" title="Android Studio" style="width: 30px; height: 30px;"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" title="Visual Studio" style="width: 30px; height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" title="HTML" style="width: 30px; height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" title="CSS" style="width: 30px; height: 30px;"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" style="width: 30px; height: 30px;"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" style="width: 30px; height: 30px;"/>
   <img src="https://img.utdstc.com/icon/262/0e7/2620e7b24f63f53e56a163c7a6a757269d51c228e57f8243f965c9aaa994214e:200" alt="x64dbg" title="x64dbg" style="width: 30px; height: 30px;"/>
-  <img src="https://static.wikia.nocookie.net/logopedia/images/2/26/DnSpy-logo.png/revision/latest?cb=20230313030417" alt="dnSpy" title="dnSpy" style="width: 30px; height: 30px;"/>
+  <img src="https://static.wikia.nocookie.net/logopedia/images/2/26/DnSpy-logo.png/revision/latest?cb=20230313030417" alt="dnSpy" title="dnSpy" style="width: 30px; height: 30px;"/
 </div>
 
 
