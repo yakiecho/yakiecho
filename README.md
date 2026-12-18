@@ -29,7 +29,7 @@
     <strong>Java</strong>: Scripts, programs for CC:T, OC-2 in Minecraft
   </li>
   <li>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ArmA_3_Logo_%28Black_Transparent%29.png/320px-ArmA_3_Logo_%28Black_Transparent%29.png" alt="Arma 3 SQF" style="width: 30px; height: auto; vertical-align: middle;"/> 
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/ArmA_3_Logo_%28Black_Transparent%29_%28SVG%29.svg/3840px-ArmA_3_Logo_%28Black_Transparent%29_%28SVG%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Arma 3 SQF" style="width: 30px; height: auto; vertical-align: middle;"/> 
     <strong>Arma 3 SQF</strong>
   </li>
   
